@@ -579,5 +579,12 @@
   "name": "Recipe Linking",
   "msg": "walk4 linking r22 for Tyler (not agreed)",
   "date": "2026-11-28"
+ },
+ {
+  "v": "firstrun-r16",
+  "mockup": "index.html",
+  "name": "First run",
+  "msg": "First run r16",
+  "date": "2026-11-28"
  }
 ]
