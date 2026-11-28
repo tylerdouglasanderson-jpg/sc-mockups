@@ -607,5 +607,12 @@
   "name": "Cook",
   "msg": "cook r8: scrollbar, motion, hover up to today's rules",
   "date": "2026-11-28"
+ },
+ {
+  "v": "supporthub-r9",
+  "mockup": "index.html",
+  "name": "Support hub + About",
+  "msg": "Support hub + About r9",
+  "date": "2026-11-28"
  }
 ]
