@@ -565,5 +565,12 @@
   "name": "Plan a week round 62",
   "msg": "",
   "date": "2026-11-28"
+ },
+ {
+  "v": "firstrun-r15",
+  "mockup": "index.html",
+  "name": "First run",
+  "msg": "First run r15 (Tyler 13:25 notes)",
+  "date": "2026-11-28"
  }
 ]
