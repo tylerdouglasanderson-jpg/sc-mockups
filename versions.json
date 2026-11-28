@@ -586,5 +586,12 @@
   "name": "First run",
   "msg": "First run r16",
   "date": "2026-11-28"
+ },
+ {
+  "v": "outside-r9",
+  "mockup": "index.html",
+  "name": "Outside pages",
+  "msg": "outside pages r9: shopper can add items (switch)",
+  "date": "2026-11-28"
  }
 ]
