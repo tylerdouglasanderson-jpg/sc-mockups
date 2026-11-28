@@ -600,5 +600,12 @@
   "name": "Cook",
   "msg": "cook r8: scrollbar, motion, hover up to today's rules",
   "date": "2026-11-28"
+ },
+ {
+  "v": "cook-r8b",
+  "mockup": "index.html",
+  "name": "Cook",
+  "msg": "cook r8: scrollbar, motion, hover up to today's rules",
+  "date": "2026-11-28"
  }
 ]
