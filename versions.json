@@ -642,5 +642,12 @@
   "name": "Simple Meals",
   "msg": "Simple Meals v1 r12 (stopped; best panel 8.2 at r10)",
   "date": "2026-11-28"
+ },
+ {
+  "v": "settings-r35",
+  "mockup": "index.html",
+  "name": "Settings r35 (food page)",
+  "msg": "",
+  "date": "2026-11-29"
  }
 ]
