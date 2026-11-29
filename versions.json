@@ -635,5 +635,12 @@
   "name": "Plan a week r66",
   "msg": "",
   "date": "2026-11-28"
+ },
+ {
+  "v": "simple-meals-r12",
+  "mockup": "index.html",
+  "name": "Simple Meals",
+  "msg": "Simple Meals v1 r12 (stopped; best panel 8.2 at r10)",
+  "date": "2026-11-28"
  }
 ]
